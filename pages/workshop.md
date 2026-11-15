@@ -53,8 +53,8 @@ Miss a workshop? We'll likely run it again next semester. Check back here for up
 | Monday               | Oct 26, 2026 | [Advanced Soldering (Surface-mount)](https://docs.google.com/presentation/d/1yOqEwZcNsGMKIDbDooMGtGI2-DUetqCF/edit?slide=id.p2#slide=id.p2)                                                                                                                                              |
 | Monday               | Nov 02, 2026 | [Bass Booster (Audio Circuits)](https://docs.google.com/presentation/d/1fDCu-3zPBPkStLCe6s4-qWBMAFCmAk5wVa5C9ZsRqRk/edit?usp=sharing)                                                                                                                                                   |
 | Monday               | Nov 09, 2026 | [Tesla Coils](https://docs.google.com/presentation/d/1olGsxmv6okPtYeRlM45c88onwdOTGMFQ/edit?usp=sharing&ouid=115728976708666725389&rtpof=true&sd=true)                                                                                                                                                                     |
-| Monday               | Nov 16, 2026 | Embedded Design                                                                                                                                                                 |
-| Monday               | Nov 23, 2026 | Radio Transmitters                                                                                                                                                              |
+| Monday               | Nov 16, 2026 | [Radio Transmitters](https://docs.google.com/presentation/d/1PMk42WTyfe6XVV_JYxx7XjngYGq_aBeRBLCq--4HiXs/edit?usp=sharing)                                                                                                                                                                 |
+| Monday               | Nov 23, 2026 | Embedded Design                                                                                                                                                              |
 </div>
 Note that the October 15th workshop is being held in 503 Hayden Hall!
 ## Workshop Descriptions
@@ -131,7 +131,7 @@ Use the accordions below to browse past semesters and explore what we’ve cover
 -->
 
 <details open>
-    <summary><strong>Fall 2025</strong></summary>
+    <summary><strong>Spring 2026</strong></summary>
 
 | Location                 | Time    |
 |--------------------------|---------|

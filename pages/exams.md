@@ -32,7 +32,7 @@ Check the table below if you qualify. **Make sure to bring your STUDENT ID / HUS
 |**Qualification**|**Waived Fees**|
 |---|---|
 |Students 25 and under (any school)|Both fees waived|
-|Graduate students 26+ (any school)|Reach out head of time over [email](mailto:eboard@nuwireless.org) or [Slack](https://neuwireless.slack.com/join/signup)|
+|Graduate students 26+ (any school)|Reach out ahead of time over [email](mailto:eboard@nuwireless.org) or [Slack](https://neuwireless.slack.com/join/signup)|
 |Northeastern faculty|Exam fee waived|
 
 ## Upcoming Exams

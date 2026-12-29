@@ -20,10 +20,26 @@ The exam format is multiple choice, and there are more questions depending on th
 
 The exam is administered electronically, so you must bring a **laptop**. A calculator is also allowed, but you must clear the memory before the exam. You are also encouraged to bring scratch paper and a writing utensil.
 
+## Licensing and Exam Fees
+
+Receiving an amateur radio call sign *usually* requires paying some fees, however you **may be eligible for an exception**:
+
+- The test licensing fee (we collect $7 at the start of the exam, cash-only)
+- The FCC fee ($35, paid online)
+
+Check the table below if you qualify. **Make sure to bring your STUDENT ID / HUSKY CARD to the exam**:
+
+|**Qualification**|**Waived Fees**|
+|---|---|
+|Students 25 and under (any school)|Both fees waived|
+|Graduate students 26+ (any school)|Reach out head of time over [email](mailto:eboard@nuwireless.org) or [Slack](https://neuwireless.slack.com/join/signup)|
+|Northeastern faculty|Exam fee waived|
+
 ## Upcoming Exams
 
 We generally hold exams on the third Thursday of each month from 6 to 7pm. Please sign up for the exam you wish to take below.
 
-<a href="https://ham.study/sessions/6aa0c508e66c05c5b1128239/1" class="retro-button">September 24 @6PM</a>
-<a href="https://ham.study/sessions/6aba9826a7b0e348ed6f5fd9/1" class="retro-button">October 15 @6PM</a>
-<a href="https://ham.study/sessions/6abbdd71d57a8464f9ae6b54/1" class="retro-button">November 19 @6PM</a>
+<a href="https://ham.study/sessions/6b33e732dcfd9632fda84b9b/1" class="retro-button">January 28 @6PM</a>
+<a href="https://ham.study/sessions/6b33e74dcf49d35186c44f50/1" class="retro-button">February 18 @6PM</a>
+<a href="https://ham.study/sessions/6b33e758cf49d3c851c45055/1" class="retro-button">March 18 @6PM</a>
+<a href="https://ham.study/sessions/6b33e76d04f8b532fefbcd92/1" class="retro-button">April 15 @6PM</a>
